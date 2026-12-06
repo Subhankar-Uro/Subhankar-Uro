@@ -10,8 +10,8 @@ I’m a Computer Science and Business Systems undergraduate. I build systems, ru
 | --- | --- |
 | Computing and infrastructure | **[Mini-Inference Engine](https://github.com/Subhankar-Uro/Mini-Inference-Engine).** I built a matched PyTorch inference comparison. Output token IDs agreed in all 16 CPU/CUDA cases. The evidence includes two CUDA regressions. |
 | Intelligence and research | **[OMEGA-R0](https://github.com/Subhankar-Uro/OMEGA-R0).** I built a Transformer training foundation with tested checkpoint continuation. Forward execution and the small synthetic training experiments have separate evidence. |
-| Applied engineering | **ALCOP Blackwell adaptation and AEGIS-4D.** I adapted the upstream ALCOP compiler artifact for Blackwell and developed a separate perception and verified-replay prototype. Persistent identity quality remains unevaluated. |
-| Business and product | **QuickTuto.** I built a tutoring-marketplace prototype and tested the synthetic journey from skill discovery through booking, sandbox payment, session follow-up and ledger reconciliation. |
+| Applied engineering | **[ALCOP Observatory](https://github.com/Subhankar-Uro/ALCOP-Observatory-Case-Study) and [AEGIS-4D](https://github.com/Subhankar-Uro/AEGIS-4D-Portfolio).** I adapted the upstream ALCOP compiler artifact for Blackwell and developed a separate perception and verified-replay prototype. Persistent identity quality remains unevaluated. |
+| Business and product | **[QuickTuto case study](https://github.com/Subhankar-Uro/QuickTuto-Case-Study).** I built a tutoring-marketplace prototype and tested the synthetic journey from skill discovery through booking, sandbox payment, session follow-up and ledger reconciliation. |
 
 ## Applied industry experience
 
